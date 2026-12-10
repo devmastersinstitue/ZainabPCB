@@ -96,7 +96,7 @@ const ACPcbCourse = () => {
             <h1 className="mt-7 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               Inverter AC PCB
               <span className="block text-cyan-400">
-                Repair Training
+                Repair Course in Lahore
               </span>
             </h1>
 
@@ -138,31 +138,31 @@ const ACPcbCourse = () => {
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="text-lg font-bold text-cyan-400">
-                  Limited
+                  2 Months
                 </p>
 
                 <p className="mt-1 text-sm text-slate-300">
-                  Class Strength
+                  Course Duration
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="text-lg font-bold text-cyan-400">
-                  Practical
+                  11 AM - 6 PM
                 </p>
 
                 <p className="mt-1 text-sm text-slate-300">
-                  Hands-On Training
+                  Daily Class Schedule
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="text-lg font-bold text-cyan-400">
-                  One-on-One
+                  70%
                 </p>
 
                 <p className="mt-1 text-sm text-slate-300">
-                  Personal Guidance
+                  Practical Training
                 </p>
               </div>
 
@@ -193,9 +193,10 @@ const ACPcbCourse = () => {
             </h2>
 
             <p className="mt-6 leading-8 text-slate-600">
-              Zainab PCB Repairing & Training provides professional Inverter AC
-              PCB Repair Training for students and technicians who want to
-              develop practical electronic repair skills.
+              Zainab PCB Repairing & Training in Lahore offers a two-month
+              Inverter AC PCB Repair Course for students and technicians.
+              Training includes practical fault diagnosis, component testing,
+              and PCB repair using professional equipment.
             </p>
 
             <p className="mt-4 leading-8 text-slate-600">

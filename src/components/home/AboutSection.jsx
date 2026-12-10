@@ -19,7 +19,7 @@ const AboutSection = () => {
 
               <img
                 src={Trainer}
-                alt="Training"
+                alt="PCB repair trainer at Zainab PCB in Lahore"
                 loading="lazy"
                 className="h-full w-full object-cover"
               />

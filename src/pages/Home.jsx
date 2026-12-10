@@ -14,15 +14,15 @@ import FadeIn from "../components/common/FadeIn";
 
 export default function Home() {
   return (
-    <div className="pb-20 text-center text-4xl font-bold">
-      <FadeIn delay={0.1}>
-      <FeaturedCourses />
-      </FadeIn>
-      <FadeIn delay={0.1}>        
-      <GalleryPreview />
-      </FadeIn>
+    <div className="pb-20">
       <FadeIn delay={0.1}>
       <HeroSection />
+      </FadeIn>
+      <FadeIn delay={0.1}>
+        <FeaturedCourses />
+      </FadeIn>
+      <FadeIn delay={0.1}>
+        <GalleryPreview />
       </FadeIn>
       <FadeIn delay={0.1}>
       <StatisticsSection />

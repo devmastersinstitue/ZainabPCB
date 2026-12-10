@@ -103,7 +103,7 @@ const StudentFeedback = () => {
         <div className="mt-14 text-center">
 
           <Link
-            to="/student-feedback"
+            to="/feedback"
             className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-8 py-4 font-semibold text-white transition hover:bg-blue-800"
           >
 

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import contactPageData from "../data/contactPageData";
+import businessInfo from "../data/businessInfo";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -694,27 +695,37 @@ ${formData.message}
               </div>
 
               <h2 className="mt-6 text-2xl font-bold text-slate-900">
-                Zainab PCB Repairing & Training
+                {businessInfo.name}
               </h2>
 
-              <p className="mt-3 text-lg font-semibold text-blue-700">
-                Lahore, Pakistan
-              </p>
+              <address className="mt-3 max-w-md text-lg font-semibold not-italic leading-7 text-blue-700">
+                {businessInfo.displayAddress}
+              </address>
 
               <p className="mt-4 max-w-md leading-7 text-slate-600">
-                Contact us directly for the exact training location and
-                appointment details.
+                Please contact us before visiting to confirm your training or
+                repair appointment.
               </p>
 
-              <a
-                href="tel:03320967847"
-                className="mt-7 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-6 py-3.5 font-semibold text-white transition hover:bg-blue-800"
-              >
-                <Phone size={18} />
+              <div className="mt-7 flex flex-wrap justify-center gap-3">
+                <a
+                  href={businessInfo.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-6 py-3.5 font-semibold text-white transition hover:bg-blue-800"
+                >
+                  <MapPin size={18} />
+                  Open in Google Maps
+                </a>
 
-                Get Location Details
-
-              </a>
+                <a
+                  href="tel:03320967847"
+                  className="inline-flex items-center gap-2 rounded-xl border border-blue-700 px-6 py-3.5 font-semibold text-blue-700 transition hover:bg-blue-700 hover:text-white"
+                >
+                  <Phone size={18} />
+                  Call Before Visiting
+                </a>
+              </div>
 
             </div>
 

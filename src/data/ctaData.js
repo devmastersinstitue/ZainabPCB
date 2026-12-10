@@ -1,22 +1,25 @@
+import businessInfo from "./businessInfo";
+
 const ctaData = {
   badge: "Start Your Technical Career Today",
 
   title: "Ready to Become a Professional PCB Repair Technician?",
 
   description:
-    "Join Pakistan's leading practical PCB repair training institute. Learn Hybrid Inverter and Inverter AC PCB repairing from experienced instructors using real customer boards and professional diagnostic equipment.",
+    "Train with Jawad in hybrid inverter, inverter AC PCB, and fridge kit repair using practical sessions and professional diagnostic equipment.",
 
-  phone: "0332-0967847",
+  phone: businessInfo.phone,
 
-  whatsapp: "923320967847",
+  whatsapp: businessInfo.whatsapp,
 
-  location: "Lahore, Pakistan",
+  location: businessInfo.locationSummary,
 
   features: [
     "70% Practical Training",
     "Live Customer PCB Repair",
     "Certificate Included",
     "Lifetime Technical Support",
+    "Fridge Kit PCB Repair",
   ],
 };
 

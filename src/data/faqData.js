@@ -1,3 +1,5 @@
+import businessInfo from "./businessInfo";
+
 const faqData = [
   {
     id: 1,
@@ -46,6 +48,17 @@ const faqData = [
     question: "How can I enroll?",
     answer:
       "Simply contact us by phone or WhatsApp, reserve your seat, and our team will guide you through the admission process.",
+  },
+  {
+    id: 9,
+    question: "How long are the courses and what is the daily schedule?",
+    answer:
+      "Both the Hybrid Single Phase Inverter Repair and Inverter AC PCB Repair courses run for two months. Classes are scheduled daily from 11:00 AM to 6:00 PM. Contact us to confirm availability before visiting.",
+  },
+  {
+    id: 10,
+    question: "Where is Zainab PCB Repairing & Training located?",
+    answer: `Zainab PCB Repairing & Training is located in ${businessInfo.locationSummary}, Pakistan. Please contact us before visiting to confirm availability.`,
   },
 ];
 

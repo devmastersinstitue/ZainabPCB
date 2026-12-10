@@ -13,6 +13,7 @@ const aboutPageData = {
       "Zainab PCB Repairing & Training is a professional technical training institute focused on PCB repairing and inverter repair education.",
       "Our training is designed for beginners, technicians, electricians, engineers, solar professionals, and workshop owners who want to develop practical PCB troubleshooting and repair skills.",
       "Instead of focusing only on classroom theory, we emphasize hands-on practical sessions, real fault diagnosis, component-level repair, and professional testing techniques.",
+      "Training is led by Jawad at our Lahore location near Badshahi Mosque.",
     ],
   },
 

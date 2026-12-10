@@ -1,4 +1,10 @@
-import { CheckCircle2, ArrowRight, Clock, GraduationCap } from "lucide-react";
+import {
+  CheckCircle2,
+  ArrowRight,
+  CalendarDays,
+  Clock,
+  GraduationCap,
+} from "lucide-react";
 import { Link } from "react-router-dom";
 import coursesData from "../../data/coursesData";
 import Container from "../common/Container";
@@ -23,14 +29,13 @@ const FeaturedCourses = () => {
 
         <div className="grid gap-10 lg:grid-cols-2">
           {coursesData.map((course, index) => (
-            <FadeIn delay={index * 0.1}>
+            <FadeIn key={course.id} delay={index * 0.1}>
               <div
-                key={course.id}
                 className="overflow-hidden rounded-3xl bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
               >
                 <img
                   src={course.image}
-                  alt={course.title}
+                  alt={course.imageAlt}
                   className="h-64 w-full object-cover"
                 />
 
@@ -46,6 +51,12 @@ const FeaturedCourses = () => {
                       <GraduationCap size={16} />
 
                       {course.level}
+                    </div>
+
+                    <div className="flex items-center gap-2 rounded-full bg-cyan-100 px-4 py-2 text-sm font-medium text-cyan-700">
+                      <CalendarDays size={16} />
+
+                      {course.schedule}
                     </div>
                   </div>
 

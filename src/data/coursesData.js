@@ -4,11 +4,14 @@ import acCourse from "../assets/images/courses/InverterACPCBRepairingTraining.jp
 const coursesData = [
   {
     id: 1,
-    title: "Hybrid Single Phase Inverter Repair Training",
+    title: "Hybrid Solar Inverter Repair Training (Single Phase)",
 
     image: HybridInverter,
+    imageAlt: "Hybrid inverter repair training at Zainab PCB in Lahore",
 
-    duration: "Professional Course",
+    duration: "2 Months",
+
+    schedule: "Daily, 11:00 AM - 6:00 PM",
 
     level: "Beginner to Advanced",
 
@@ -33,8 +36,11 @@ const coursesData = [
     title: "Inverter AC PCB Repair Training",
 
     image: acCourse,
+    imageAlt: "Inverter AC PCB repair training at Zainab PCB in Lahore",
 
-    duration: "Professional Course",
+    duration: "2 Months",
+
+    schedule: "Daily, 11:00 AM - 6:00 PM",
 
     level: "Beginner to Advanced",
 

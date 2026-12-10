@@ -140,7 +140,7 @@ const Services = () => {
 
                   <img
                     src={service.image}
-                    alt={service.title}
+                    alt={service.imageAlt || service.title}
                     loading="lazy"
                     className="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
                   />

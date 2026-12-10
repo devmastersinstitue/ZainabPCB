@@ -5,7 +5,7 @@ const AnimatedCounter = ({
   duration = 2000,
   suffix = "",
 }) => {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(end);
   const [started, setStarted] = useState(false);
 
   const ref = useRef(null);
@@ -14,7 +14,9 @@ const AnimatedCounter = ({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
+          setCount(0);
           setStarted(true);
+          observer.unobserve(ref.current);
         }
       },
       {

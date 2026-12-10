@@ -36,7 +36,7 @@ const RepairServices = () => {
 
             <img
               src={RepairLabImage}
-              alt="Repair Lab"
+              alt="PCB repair laboratory at Zainab PCB in Lahore"
               className="rounded-3xl shadow-xl"
             />
 

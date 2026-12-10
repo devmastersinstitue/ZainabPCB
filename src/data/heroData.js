@@ -1,8 +1,9 @@
 import Trainer from "./../assets/images/hero/trainer.png";
 import Workshop from "./../assets/images/hero/workshop.jpg";
+import businessInfo from "./businessInfo";
 
 const heroData = {
-  badge: "Pakistan's Leading PCB Repair Training Institute",
+  badge: "Practical PCB Repair Training in Lahore",
 
   title: {
     line1: "Become a Professional",
@@ -66,7 +67,7 @@ const heroData = {
       label: "Practical Learning",
     },
     {
-      value: "9 AM - 9 PM",
+      value: "24/7",
       label: "Technical Support",
     },
   ],
@@ -74,6 +75,7 @@ const heroData = {
   highlights: [
     "Hybrid Single Phase Inverter Repair",
     "Inverter AC PCB Repair",
+    "Fridge Kit PCB Repair",
     "Oscilloscope Training",
     "Real Customer Fault Diagnosis",
     "Professional Repair Lab",
@@ -82,18 +84,18 @@ const heroData = {
   image: {
     trainer: Trainer,
     workshop: Workshop,
-    alt: "Zainab PCB Repairing & Training",
+    alt: "PCB repair training workshop at Zainab PCB in Lahore",
   },
 
   experience: {
     title: "Professional Practical Training",
-    subtitle: "Learn with Real Customer PCBs",
+    subtitle: "Training led by Jawad with real customer PCBs",
   },
 
   contact: {
-    phone: "0332-0967847",
-    whatsapp: "923320967847",
-    location: "Lahore, Pakistan",
+    phone: businessInfo.phone,
+    whatsapp: businessInfo.whatsapp,
+    location: businessInfo.locationSummary,
   },
 };
 

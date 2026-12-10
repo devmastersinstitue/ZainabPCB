@@ -1,9 +1,11 @@
+import businessInfo from "./businessInfo";
+
 const contactPageData = {
   hero: {
     badge: "Get In Touch",
     title: "Start Your Journey With Zainab PCB Repairing & Training",
     description:
-      "Have a question about our inverter repair training or PCB repair services? Contact us directly and our team will help you with your enquiry.",
+      "Have a question about our inverter repair training, PCB repair, or fridge kit repair services? Contact us for course and appointment details.",
   },
 
   contactInfo: [
@@ -27,10 +29,10 @@ const contactPageData = {
       id: 3,
       type: "Location",
       title: "Training Location",
-      value: "Lahore, Pakistan",
+      value: businessInfo.displayAddress,
       description:
-        "Contact us for complete training location details.",
-      href: "#location",
+        "Visit our Lahore training location. Please contact us before visiting.",
+      href: businessInfo.mapUrl,
     },
     {
       id: 4,
@@ -45,7 +47,7 @@ const contactPageData = {
 
   courses: [
     "Hybrid Single Phase Inverter Repair Training",
-    "Inverter AC Kit Repair Training",
+    "Inverter AC PCB Repair Training",
   ],
 
   subjects: [

@@ -91,9 +91,9 @@ const HybridCourse = () => {
             </span>
 
             <h1 className="mt-7 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-              Hybrid Single Phase
+              Hybrid Solar Inverter
               <span className="block text-blue-400">
-                Inverter Repair Training
+                Repair Course in Lahore
               </span>
             </h1>
 
@@ -132,31 +132,31 @@ const HybridCourse = () => {
             <div className="mx-auto mt-14 grid max-w-3xl gap-4 sm:grid-cols-3">
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
                 <p className="text-2xl font-bold text-blue-400">
+                  2 Months
+                </p>
+
+                <p className="mt-1 text-sm text-slate-300">
+                  Course Duration
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p className="text-2xl font-bold text-blue-400">
+                  11 AM - 6 PM
+                </p>
+
+                <p className="mt-1 text-sm text-slate-300">
+                  Daily Class Schedule
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p className="text-2xl font-bold text-blue-400">
                   70%
                 </p>
 
                 <p className="mt-1 text-sm text-slate-300">
                   Practical Training
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-2xl font-bold text-blue-400">
-                  Live
-                </p>
-
-                <p className="mt-1 text-sm text-slate-300">
-                  PCB Repair Practice
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-2xl font-bold text-blue-400">
-                  Lifetime
-                </p>
-
-                <p className="mt-1 text-sm text-slate-300">
-                  Technical Support
                 </p>
               </div>
             </div>
@@ -180,12 +180,14 @@ const HybridCourse = () => {
             </span>
 
             <h2 className="mt-6 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
-              Become a Professional Hybrid Inverter Repair Technician
+              Practical Hybrid Solar Inverter Repair Training
             </h2>
 
             <p className="mt-6 leading-8 text-slate-600">
-              Are you searching for professional Hybrid Single Phase Inverter
-              Repair Training in Lahore, Pakistan?
+              Looking for a Hybrid Solar Inverter Repair Course in Pakistan?
+              Zainab PCB Repairing & Training in Lahore offers two-month
+              practical training in single-phase inverter PCB diagnosis,
+              component-level repair, and oscilloscope-based testing.
             </p>
 
             <p className="mt-4 leading-8 text-slate-600">

@@ -4,7 +4,7 @@ const aboutData = {
   title: "Welcome to Zainab PCB Repairing & Training",
 
   description:
-    "Zainab PCB Repairing & Training is one of Pakistan's leading institutes for Hybrid Single Phase Inverter Repair and Inverter AC PCB Repair Training. We provide practical, hands-on learning using real customer PCBs, modern diagnostic equipment, and industry-standard repair techniques.",
+    "Zainab PCB Repairing & Training in Lahore offers practical courses in Hybrid Single Phase Inverter Repair and Inverter AC PCB Repair. Training is led by Jawad and includes real customer PCBs, diagnostic equipment, and component-level repair techniques.",
 
   description2:
     "Whether you are a beginner, technician, electrician, engineer, or business owner, our professional training helps you become a confident PCB repair expert and prepares you for a successful technical career.",
