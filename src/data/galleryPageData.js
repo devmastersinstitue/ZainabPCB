@@ -1,13 +1,12 @@
-import HybridSolarInverterRepairTraining from "./../../../ZainabPCB/src/assets/images/courses/HybridSolarInverterRepairTraining.jpeg";
-import InverterACPCBRepairingTraining from "./../../../ZainabPCB/src/assets/images/courses/InverterACPCBRepairingTraining.jpeg";
-import PCBRepairTraining from "./../../../ZainabPCB/src/assets/images/gallery/pcb-repair-training.png";
-import StudentsPracticalSession from "./../../../ZainabPCB/src/assets/images/gallery/students-practical-session.jpg";
-import HybridInverterRepair from "./../../../ZainabPCB/src/assets/images/gallery/hybrid-inverter-repair.jpg";
-import RepairLaboratory from "./../../../ZainabPCB/src/assets/images/gallery/repair-laboratory.jpg";
-import ProfessionalEquipment from "./../../../ZainabPCB/src/assets/images/gallery/professional-equipment.jpg";
-import StudentSuccess from "./../../../ZainabPCB/src/assets/images/gallery/student-success.jpg";
-import StudentLearningPCBRepair from "./../../../ZainabPCB/src/assets/images/gallery/professional-equipment.jpg";
-import StudentsDuringTraining from "./../../../ZainabPCB/src/assets/images/gallery/professional-equipment.jpg";
+import HybridSolarInverterRepairTraining from "../assets/images/courses/HybridSolarInverterRepairTraining.jpeg";
+import InverterACPCBRepairingTraining from "../assets/images/courses/InverterACPCBRepairingTraining.jpeg";
+import PCBRepairTraining from "../assets/images/gallery/PCB-Repair-Training.png";
+import StudentsPracticalSession from "../assets/images/gallery/students-practical-session.jpg";
+import HybridInverterRepair from "../assets/images/gallery/hybrid-inverter-repair.jpg";
+import RepairLaboratory from "../assets/images/gallery/repair-laboratory.jpg";
+import ProfessionalEquipment from "../assets/images/gallery/professional-equipment.jpg";
+import StudentLearningPCBRepair from "../assets/images/gallery/PCBRepairTraining.jpg";
+import StudentsDuringTraining from "../assets/images/gallery/StudentsPracticalSession.jpg";
 
 const galleryPageData = {
   hero: {
